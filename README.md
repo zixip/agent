@@ -12,14 +12,15 @@
 <p align="center">Let OpenClaw, Hermes, Claude Code, Codex or any agent that runs commands publish a business's website,<br>make its links and QR codes, and follow up on its leads and orders.</p>
 
 The `zixip` skill teaches an agent the [`zixip` CLI](https://github.com/zixip/sdk). Works on every
-Zixip plan, Free included.
+Zixip plan, Free included, with no key: `zixip login` signs in through the browser. On a server
+with no browser, set `ZIXIP_API_KEY` to a key from Zixip → Integrations instead.
 
 ## Install
 
 ```bash
 npx skills add zixip/agent              # the skill (Claude Code, Codex, OpenClaw, Hermes…)
 npm install -g https://github.com/zixip/sdk/tarball/main         # the zixip command it uses
-export ZIXIP_API_KEY=zx_live_…          # a key from Zixip → Integrations → AI apps and API keys
+zixip login                             # Zixip opens in your browser: pick the workspace, Allow
 ```
 
 Then ask your agent: "Publish this folder as my bakery's site", "Make a QR code for the menu",

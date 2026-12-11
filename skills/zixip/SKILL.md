@@ -9,12 +9,13 @@ description: Run a small business's online presence with the zixip CLI - publish
 
 ```bash
 npm install -g https://github.com/zixip/sdk/tarball/main        # installs the `zixip` command (Node 20+)
-export ZIXIP_API_KEY=zx_live_…         # or: zixip login
+zixip login                            # Zixip opens in the browser: the person picks the workspace, Allow
 zixip whoami                           # the workspace, its plan and what's left
 ```
 
-The person creates the key in Zixip → Integrations → AI apps and API keys (every plan, Free
-included; Write to publish). Never print the key, put it in a web page or commit it.
+No key needed on a computer with a browser (every plan, Free included). On a server with no
+browser, the person creates a key in Zixip → Integrations → AI apps and API keys and you set
+`ZIXIP_API_KEY`; never print a key, put it in a web page or commit it.
 
 ## What to run
 
