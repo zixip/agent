@@ -18,7 +18,7 @@ Zixip plan, Free included.
 
 ```bash
 npx skills add zixip/agent              # the skill (Claude Code, Codex, OpenClaw, Hermes…)
-npm install -g github:zixip/sdk         # the zixip command it uses
+npm install -g https://github.com/zixip/sdk/tarball/main         # the zixip command it uses
 export ZIXIP_API_KEY=zx_live_…          # a key from Zixip → Integrations → AI apps and API keys
 ```
 

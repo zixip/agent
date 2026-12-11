@@ -8,7 +8,7 @@ description: Run a small business's online presence with the zixip CLI - publish
 ## Set up once
 
 ```bash
-npm install -g github:zixip/sdk        # installs the `zixip` command (Node 20+)
+npm install -g https://github.com/zixip/sdk/tarball/main        # installs the `zixip` command (Node 20+)
 export ZIXIP_API_KEY=zx_live_…         # or: zixip login
 zixip whoami                           # the workspace, its plan and what's left
 ```
