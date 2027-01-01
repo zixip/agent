@@ -26,6 +26,11 @@ zixip login                             # Zixip opens in your browser: pick the 
 Then ask your agent: "Publish this folder as my bakery's site", "Make a QR code for the menu",
 "Who wrote to me this week?", "Import this price list and show me new orders".
 
+With CLI 0.2.0 use `zixip orders --attention requests --json` to find return requests.
+Ask the agent to check the latest order before recording a shipment, payment or inspection.
+The seller handles all money. Prepare an order email with `zixip email-flows` and let the
+owner review and enable it in Settings → Email.
+
 ## Apps with sign-in instead
 
 Chat apps don't run commands: they connect over MCP with a sign-in, no key.
